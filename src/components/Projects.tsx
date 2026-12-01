@@ -21,8 +21,22 @@ interface ProjectItem {
 }
 
 const projects: ProjectItem[] = [
-  { 
+  {
     id: "MISSION 01",
+    title: "OptionPilot",
+    subtitle: "NSE Options Strategy & Live F&O Platform",
+    desc: "A cross-platform web and mobile options strategy analysis platform for the Indian F&O market with shared payoff calculations, risk-budget ranking, and live market-data streaming.",
+    tech: ["Next.js 16", "TypeScript", "Expo", "Neon Postgres", "Prisma", "Node.js"],
+    bullets: [
+      "Built a monorepo options analysis platform across Next.js web and Expo mobile apps sharing payoff tables, 12 strategy calculators, and market-feed rules via @optionpilot/shared.",
+      "Engineered a live derivatives board powered by a Node.js SSE/WebSocket relay streaming Upstox market data with HMAC tokens, backed by Neon Postgres, Prisma, and risk-budget strategy ranking."
+    ],
+    demo: "https://www.optionpilot.tech",
+    repo: "https://github.com/Chidanandareddyj/OptionPilot",
+    bounty: "1,000,000,000"
+  },
+  { 
+    id: "MISSION 02",
     title: "SheetFlow",
     subtitle: "Real-Time Collaborative Spreadsheet",
     desc: "A real-time collaborative spreadsheet engine supporting live multi-user editing with cursor presence indicators and <100ms cell sync latency.",
@@ -36,7 +50,7 @@ const projects: ProjectItem[] = [
     bounty: "850,000,000"
   },
   { 
-    id: "MISSION 02",
+    id: "MISSION 03",
     title: "Neighborhood Carpool",
     subtitle: "AWS Serverless Matching Service",
     desc: "A full-stack carpool platform deploying matching logic on AWS Lambda and containerized microservices using Amazon ECR.",
@@ -53,7 +67,7 @@ const projects: ProjectItem[] = [
     bounty: "950,000,000"
   },
   { 
-    id: "MISSION 03",
+    id: "MISSION 04",
     title: "Smart Commerce (TechHeaven)",
     subtitle: "Enterprise E-Commerce Architecture",
     desc: "A production-style full-stack e-commerce platform featuring JWT authentication, role-based authorization, and Swagger documentation.",
@@ -70,7 +84,7 @@ const projects: ProjectItem[] = [
     bounty: "750,000,000"
   },
   { 
-    id: "MISSION 04",
+    id: "MISSION 05",
     title: "NiftySignal",
     subtitle: "NSE Market Predictor & Dashboard",
     desc: "An ML-driven financial forecasting dashboard predicting short-term market trends using LSTM and ensemble models on NSE historical data.",
